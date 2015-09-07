@@ -1,4 +1,4 @@
-Coffee Bot
+# Coffee Bot
 
 A weight based measurement of the number of cups of Coffee currently available in the kitchen.
 
